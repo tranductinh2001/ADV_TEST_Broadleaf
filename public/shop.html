@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Broadleaf Commerce | __APP_MODE__</title>
+  <link rel="stylesheet" href="/shop.css" />
+</head>
+<body data-mode="__APP_MODE__">
+  <!-- 1. Top Announcement Bar (exact broadleafcommerce.com style) -->
+  <div class="announce-bar">
+    <span>📣 Broadleaf named Champion in 2026 Info-Tech Digital Commerce Report! <u>Read More</u></span>
+    <span class="mode-tag __APP_BADGE_CLASS__">__APP_BADGE__</span>
+  </div>
+
+  <!-- 2. Main Navigation Header -->
+  <header class="bl-header">
+    <div class="bl-header-inner">
+      <a class="bl-logo" href="#heroSec">
+        <svg class="leaf-svg" viewBox="0 0 36 32" width="28" height="24" aria-hidden="true">
+          <path d="M18 28 C12 24, 3 16, 4 5 C13 5, 17 13, 18 28 Z" fill="#8CD400"/>
+          <path d="M18 28 C20 14, 24 6, 33 4 C33 17, 25 25, 18 28 Z" fill="#03792B"/>
+        </svg>
+        <div class="logo-word">
+          <span class="logo-main">broadleaf</span>
+          <span class="logo-sub">commerce</span>
+        </div>
+      </a>
+
+      <nav class="bl-nav">
+        <a href="#platformSec">Products</a>
+        <a href="#checkoutSec">Checkout</a>
+        <a href="#pricingSec">Pricing &amp; Promos</a>
+        <a href="#adminSec">Admin</a>
+      </nav>
+
+      <div class="header-actions">
+        <span id="contextChip" class="ctx-chip">Context: en-US / USD</span>
+        <a href="#checkoutSec" class="btn-lime">&gt;_ Book A Demo</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 3. Hero Section (cloned from broadleafcommerce.com) -->
+  <section id="heroSec" class="hero-sec">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <span class="warm-pill">You build it. We back it.</span>
+        <h1>The only platform made for complex commerce</h1>
+        <p class="hero-desc">
+          Gain true ownership over your AI Roadmap, TCO, cloud choice, and the things that make your business different. Control what comes next.
+        </p>
+        <div class="hero-ctas">
+          <a href="#checkoutSec" class="btn-green">See the Proof (Checkout)</a>
+          <a href="#adminSec" class="btn-outline">Open Broadleaf Admin</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <!-- Decorative leaves matching homepage -->
+        <svg class="hero-leaves" viewBox="0 0 320 260" aria-hidden="true">
+          <path d="M90 250 C30 210, 15 110, 40 30 C110 50, 130 140, 90 250 Z" fill="#9CE000" opacity="0.9"/>
+          <path d="M120 260 C130 160, 185 85, 250 75 C245 170, 185 240, 120 260 Z" fill="#03792B" opacity="0.92"/>
+          <path d="M235 125 C215 65, 235 15, 295 5 C305 60, 275 110, 235 125 Z" fill="#EE4F22" opacity="0.9"/>
+        </svg>
+
+        <!-- Floating Admin Catalog Preview matching image1.jpg -->
+        <div class="mini-admin-card">
+          <div class="mini-sidebar">
+            <div class="mini-s-logo">🍃</div>
+            <div class="mini-s-item">Tenant Management</div>
+            <div class="mini-s-item active">Catalog</div>
+            <div class="mini-s-sub">Catalogs</div>
+            <div class="mini-s-sub">Categories</div>
+            <div class="mini-s-sub">Products</div>
+            <div class="mini-s-item">Pricing</div>
+            <div class="mini-s-item">Content Management</div>
+          </div>
+          <div class="mini-body">
+            <div class="mini-top"><strong>Catalogs</strong> <span class="mini-pill">LIST</span></div>
+            <table class="mini-tbl">
+              <thead><tr><th>Name</th><th>Application</th><th>Price List</th><th>Currency</th></tr></thead>
+              <tbody>
+                <tr><td>Contractor Catalog</td><td>Heat Clinic Pro</td><td>Contract Tier 2</td><td>USD</td></tr>
+                <tr><td>Retail Catalog</td><td>Broadleaf Home</td><td>List Price</td><td>USD</td></tr>
+                <tr><td>Master Product Catalog</td><td>All Applications</td><td>List Price</td><td>USD</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Open for Commerce (cloned from image2.jpg) -->
+  <section id="platformSec" class="platform-sec">
+    <div class="sec-center-head">
+      <div class="green-eyebrow">THE BROADLEAF PLATFORM</div>
+      <h2>Open for Commerce</h2>
+      <p>We simplify commerce fundamentals, giving you unlimited innovation potential. Built on flexible Java &amp; Spring architecture.</p>
+    </div>
+
+    <div class="green-board">
+      <div class="suite-row">
+        <div class="suite-box">
+          <div class="suite-title">Transaction Suite →</div>
+          <div class="suite-tiles">
+            <a href="#checkoutSec" class="g-tile">🛒 Cart &amp; Checkout</a>
+            <a href="#checkoutSec" class="g-tile">📦 Inventory &amp; Fulfillment</a>
+            <a href="#checkoutSec" class="g-tile">👤 Customer &amp; Orders</a>
+            <a href="#checkoutSec" class="g-tile">💳 Payment &amp; Tax</a>
+          </div>
+        </div>
+
+        <div class="suite-box">
+          <div class="suite-title">Merchandising Suite →</div>
+          <div class="suite-tiles">
+            <a href="#adminSec" class="g-tile">🗂 Catalog Management</a>
+            <a href="#checkoutSec" class="g-tile">🔍 Product Browse &amp; Search</a>
+            <a href="#pricingSec" class="g-tile">🏷 Pricing &amp; Promos</a>
+            <a href="#adminSec" class="g-tile">📄 Headless Content</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="suite-box">
+        <div class="suite-title">Microservices &amp; Platform Accelerator →</div>
+        <div class="suite-tiles four-up">
+          <a href="#adminSec" class="g-tile">⚙ Admin</a>
+          <span class="g-tile">🏠 Tenancy</span>
+          <span class="g-tile">🛡 Auth</span>
+          <span class="g-tile">📥 Sandboxing</span>
+          <span class="g-tile">📋 Bulk Operations</span>
+          <span class="g-tile">⬇ Import</span>
+          <span class="g-tile">🕒 Scheduled Jobs</span>
+          <a href="#adminSec" class="g-tile">&lt;/&gt; Metadata</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Optimize Your Checkout Experience (cloned from image8.jpg + live interactive checkout) -->
+  <section id="checkoutSec" class="feature-split">
+    <div class="emerald-panel">
+      <div class="cart-window">
+        <div class="cart-w-head">
+          <span>Item</span>
+          <span>Qty · Price</span>
+        </div>
+        <div id="catalogList" class="hc-items"></div>
+        <div class="hc-sub-row">
+          <span>Subtotal</span>
+          <strong id="subtotalDisplay">$41.97</strong>
+        </div>
+      </div>
+
+      <!-- 20% OFF 1STBUY Badge matching image8.jpg -->
+      <div class="coupon-pill">
+        <div>
+          <div class="coupon-big">20% OFF</div>
+          <div class="coupon-code">Use code: <b>1STBUY</b> (Plugin)</div>
+        </div>
+        <label class="coupon-toggle">
+          <input type="checkbox" id="chkFlashSale" />
+          <span>APPLY OFFER</span>
+        </label>
+      </div>
+
+      <!-- Checkout Card overlapping bottom-right matching image8.jpg -->
+      <div class="checkout-window">
+        <div class="cw-title">Checkout &amp; Fulfillment</div>
+        <label>Shipping Strategy
+          <select id="shippingSelect">
+            <option value="standard">Standard Fulfillment ($5.00)</option>
+            <option value="vip_banded" selected>VIP Banded (Free &gt;= $30.00)</option>
+            <option value="null_self_managed">Null Strategy / Self-Managed ($0.00)</option>
+            <option value="flat_15k">[Config Bean] Flat Promo ($1.50)</option>
+          </select>
+        </label>
+
+        <div class="cw-checks">
+          <label><input type="checkbox" id="chkGift" /> VIP Gift Sample (-$5.00)</label>
+          <label><input type="checkbox" id="chkLoyalty" /> Loyalty Points</label>
+          <label><input type="checkbox" id="chkStopGift" /> Stop chain (HANDLED_STOP)</label>
+          <label><input type="checkbox" id="chkAsync" /> Enable TaskExecutor (Async)</label>
+          <label><input type="checkbox" id="chkSlowMail" /> Slow Mail (350ms)</label>
+        </div>
+
+        <div class="cw-row-2">
+          <label>Failure Injection
+            <select id="failSelect">
+              <option value="none">None (Normal)</option>
+              <option value="tax">Fail at CommitTax</option>
+              <option value="inventory">Fail at DecrementInventory</option>
+            </select>
+          </label>
+          <label>Order Locale
+            <select id="localeSelect">
+              <option value="en-US">en-US / USD</option>
+              <option value="vi-VN">vi-VN / VND</option>
+            </select>
+          </label>
+        </div>
+
+        <button id="placeOrderBtn" class="btn-black" type="button">Continue &amp; Place Order</button>
+      </div>
+    </div>
+
+    <div class="feature-copy">
+      <div class="green-eyebrow">TRANSACTION SUITE · CHECKOUT</div>
+      <h2>Optimize Your Checkout Experience</h2>
+      <p class="lead">
+        Easily manage cart and checkout workflows via Broadleaf's orchestration, fulfillment, payment, and notification services.
+      </p>
+
+      <div class="live-status-box">
+        <div class="res-head">
+          <strong>Runtime Order &amp; External Systems</strong>
+          <span id="orderStatusPill" class="status-badge">Ready</span>
+        </div>
+
+        <div id="orderAlert" class="order-alert hidden"></div>
+
+        <div class="state-cards">
+          <div class="st-card"><small>Customer Wallet ($100)</small><strong id="walletVal">$100.00</strong></div>
+          <div class="st-card"><small>Payment Status</small><strong id="payVal">UNPAID</strong></div>
+          <div class="st-card"><small>Tax Service</small><strong id="taxVal">UNCOMMITTED</strong></div>
+          <div class="st-card"><small>Execution Time</small><strong id="timeVal">—</strong></div>
+        </div>
+
+        <div id="orderBreakdown" class="breakdown">
+          Click <b>Continue &amp; Place Order</b> or run a Test above to inspect live behavior.
+        </div>
+
+        <div class="trace-head">Execution Trace (Bên trong Backend)</div>
+        <ul id="shopTrace" class="trace-box"></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Multiple Price Controls (cloned from image14.jpg) -->
+  <section id="pricingSec" class="pricing-sec">
+    <div class="sec-center-head">
+      <div class="green-eyebrow">PRICING &amp; PROMOS</div>
+      <h2>Multiple Price Controls</h2>
+      <p>Broadleaf provides several options for controlling price, offers, and targeting rules.</p>
+    </div>
+
+    <div class="lime-cols">
+      <div class="l-col">
+        <div class="l-pill">Price Control</div>
+        <div class="l-card"><b>Product Fields</b><span>Fields on the product</span></div>
+        <div class="l-card"><b>Price Lists</b><span>Context based pricing</span></div>
+        <div class="l-card"><b>Currency Conversion</b><span>Maintain &amp; convert currencies</span></div>
+      </div>
+      <div class="l-col">
+        <div class="l-pill">Offer Types</div>
+        <div class="l-card"><b>Order &amp; Shipping Discounts</b><span>Fixed or % discounts</span></div>
+        <div class="l-card"><b>Buy X Get Y</b><span>Promotional qualifiers</span></div>
+        <div class="l-card"><b>Bundle &amp; Voucher Offers</b><span>Code: 1STBUY</span></div>
+      </div>
+      <div class="l-col">
+        <div class="l-pill">Offer Targeting Rules</div>
+        <div class="l-card"><b>Customer Segments</b><span>FieldData.Builder rules</span></div>
+        <div class="l-card"><b>Dates and Times</b><span>Scheduled promo windows</span></div>
+        <div class="l-card"><b>Specific Products</b><span>Restriction prototypes</span></div>
+      </div>
+      <div class="l-col">
+        <div class="l-pill">Other Features</div>
+        <div class="l-card"><b>Single Use Coupons</b><span>Code generation</span></div>
+        <div class="l-card"><b>Combinability Rules</b><span>HANDLED_STOP / CONTINUE</span></div>
+        <div class="l-card"><b>Approval Workflow</b><span>Sandboxing &amp; rollback</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Build with Extreme Extensibility + Interactive Broadleaf Admin (cloned from image1.jpg & image12.jpg) -->
+  <section id="adminSec" class="feature-split reverse-split">
+    <div class="emerald-panel admin-showcase">
+      <div class="json-bubble top-json">
+{
+  "classifier": "Field",
+  "name": "url",
+  "required": true,
+  "type": "STRING"
+}
+      </div>
+
+      <div class="admin-live-shell">
+        <div class="mini-sidebar dark-sb">
+          <div class="mini-s-logo">🍃</div>
+          <div class="mini-s-item">All Applications</div>
+          <div class="mini-s-item active">Metadata &amp; Rules</div>
+          <div class="mini-s-sub">MetadataVisitor</div>
+          <div class="mini-s-sub">FieldData.Builder</div>
+          <div class="mini-s-sub">Restriction.clone()</div>
+        </div>
+
+        <div class="admin-work">
+          <div class="admin-w-title">Broadleaf Admin · Metadata &amp; Rule Engine</div>
+
+          <div class="admin-block">
+            <label>1. Entity Metadata Dispatch (Test 5 · Visitor)
+              <div class="inline-row">
+                <select id="metadataSelect">
+                  <option value="basic">BasicFieldMetadata (defaultSku)</option>
+                  <option value="collection">BasicCollectionMetadata (categoryXrefs)</option>
+                  <option value="adorned" selected>AdornedTargetCollectionMetadata (crossSale)</option>
+                  <option value="map">MapMetadata (skuAttributes)</option>
+                </select>
+                <button id="runMetaBtn" class="btn-green-sm" type="button">Query</button>
+              </div>
+            </label>
+            <div id="metaResult" class="admin-result">Click Query to build PersistencePackageRequest.</div>
+          </div>
+
+          <div class="admin-block">
+            <div class="ab-head">2. Rule Builder &amp; Filter Clone (Test 6 · Builder + Prototype)</div>
+            <div class="cw-checks">
+              <label><input type="checkbox" id="chkPosMistake" /> Positional arg swap (No Builder)</label>
+              <label><input type="checkbox" id="chkOmitOp" /> Omit operators in build()</label>
+            </div>
+            <div class="cw-row-2" style="margin-top:6px;">
+              <label>Query A (Price &gt; $) <input id="filterAInput" type="number" value="15" /></label>
+              <label>Query B (Name ~) <input id="filterBInput" type="text" value="Habanero" /></label>
+            </div>
+            <button id="runAdminFilterBtn" class="btn-green-sm" type="button" style="margin-top:6px;width:100%;">+ New Rule &amp; Run Parallel Filters</button>
+            <div id="adminFilterResult" class="admin-result">Click to run parallel filters A &amp; B.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="feature-copy">
+      <div class="green-eyebrow">ADMIN &amp; EXTENSIBILITY</div>
+      <h2>Build with Extreme Extensibility</h2>
+      <p class="lead">
+        Customize data models, admin metadata, and targeting rules without touching platform core files.
+      </p>
+      <ul class="ext-points">
+        <li><b>The Broadleaf Admin:</b> Metadata-driven UI rendered via <code>MetadataVisitor</code> (Double Dispatch).</li>
+        <li><b>Rule Builder API:</b> Fluent <code>FieldData.Builder</code> avoiding positional parameter mistakes.</li>
+        <li><b>Isolated Query Criteria:</b> <code>RestrictionFactoryImpl.clone()</code> prevents cross-query mutation.</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer class="bl-footer">
+    Broadleaf Commerce Visual Clone · Mode: <b>__APP_MODE__</b> · Group 2 AdvSE Demo
+  </footer>
+
+  <script src="/shop.js"></script>
+</body>
+</html>

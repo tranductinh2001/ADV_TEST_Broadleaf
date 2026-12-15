@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "api/index.js": {
+      "includeFiles": "{src,public}/**"
+    }
+  },
+  "rewrites": [
+    { "source": "/naive", "destination": "/api/index.js" },
+    { "source": "/naive/(.*)", "destination": "/api/index.js" },
+    { "source": "/broadleaf", "destination": "/api/index.js" },
+    { "source": "/broadleaf/(.*)", "destination": "/api/index.js" },
+    { "source": "/api/(.*)", "destination": "/api/index.js" }
+  ]
+}

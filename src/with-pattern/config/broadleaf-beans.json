@@ -1,0 +1,29 @@
+{
+  "defaultShippingBean": "standard",
+  "shippingStrategies": {
+    "standard": {
+      "type": "core",
+      "className": "StandardShippingStrategy"
+    },
+    "vip_banded": {
+      "type": "core",
+      "className": "BandedVipShippingStrategy"
+    },
+    "null_self_managed": {
+      "type": "core",
+      "className": "NullShippingStrategy"
+    },
+    "flat_15k": {
+      "type": "plugin",
+      "modulePath": "../../plugins/Flat150ConfigStrategy.js",
+      "exportName": "Flat150ConfigStrategy"
+    }
+  },
+  "externalPlugins": {
+    "flashSale": {
+      "modulePath": "../../plugins/FlashSaleBonusHandler.js",
+      "exportName": "FlashSaleBonusHandler",
+      "priority": 50
+    }
+  }
+}

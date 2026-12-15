@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2 Web Clone Broadleaf + Sơ đồ UML &amp; 6 Bài Test Design Pattern</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div>
+        <div class="eyebrow">NHÓM 2 · CÔNG NGHỆ PHẦN MỀM NÂNG CAO · TRỰC QUAN HÓA DESIGN PATTERN</div>
+        <h1>2 Website Clone Giống Hệt Nhau · Sơ đồ UML · 6 Bài Test Đặc Tính Mẫu</h1>
+      </div>
+      <div class="badge-group">
+        <a class="badge badge-soft" href="#testsSection">⬇ Tới thẳng 6 Bài Test (Phần cuối)</a>
+        <a class="badge badge-orange" href="/naive/" target="_blank">Mở riêng Web A ↗</a>
+        <a class="badge badge-teal" href="/broadleaf/" target="_blank">Mở riêng Web B ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="fileProtocolBanner" class="alert-box alert-bad hidden">
+      <strong>Lưu ý:</strong> Bạn đang mở trực tiếp tệp HTML qua <code>file://</code>. Hãy nhấp đúp tệp <code>run_demo.bat</code> trong <code>D:\Thạc sĩ\ADV\SourceCode\demo</code> hoặc truy cập <code>http://127.0.0.1:3456</code>.
+    </div>
+    <script>
+      if (window.location.protocol === 'file:') {
+        document.getElementById('fileProtocolBanner').classList.remove('hidden');
+      }
+    </script>
+
+    <!-- PHẦN 1: 2 WEBSITE CLONE GIỐNG HỆT NHAU ĐẶT CẠNH NHAU -->
+    <section class="twin-wrap">
+      <div class="twin-col">
+        <div class="twin-bar bar-orange">
+          <span><b>WEB A</b> — Giao diện gốc · Code-First (Không Pattern)</span>
+          <a href="/naive/" target="_blank">Mở tab riêng ↗</a>
+        </div>
+        <iframe id="frameA" src="/naive/" title="Web A - Không Design Pattern"></iframe>
+      </div>
+
+      <div class="twin-col">
+        <div class="twin-bar bar-teal">
+          <span><b>WEB B</b> — Giao diện gốc · Có Design Pattern (Broadleaf)</span>
+          <a href="/broadleaf/" target="_blank">Mở tab riêng ↗</a>
+        </div>
+        <iframe id="frameB" src="/broadleaf/" title="Web B - Có Design Pattern"></iframe>
+      </div>
+    </section>
+
+    <!-- PHẦN 2: SƠ ĐỒ UML & LUỒNG ĐI CHI TIẾT ĐỐI CHIẾU 2 WEB -->
+    <section id="umlSection" class="card uml-card">
+      <div class="section-head">
+        <div>
+          <h2 id="umlTitle">Sơ đồ UML &amp; Luồng xử lý chi tiết: Web A vs Web B</h2>
+          <div class="sub-hint">Trực quan hóa cơ chế hoạt động bên trong ứng với bài Test đang chọn bên dưới</div>
+        </div>
+        <a href="#testsSection" class="btn btn-soft">⬇ Chọn bài Test khác bên dưới</a>
+      </div>
+
+      <div id="whyBox" class="why-box"></div>
+
+      <div class="uml-grid">
+        <div id="umlLeftBox" class="uml-panel"></div>
+        <div id="umlRightBox" class="uml-panel"></div>
+      </div>
+    </section>
+
+    <!-- PHẦN 3 (PHẦN CUỐI): BỘ 6 BÀI TEST THEO ĐẶC TÍNH MẪU + KẾT QUẢ X-RAY + SỐ LIỆU -->
+    <section id="testsSection" class="card stage-card">
+      <div class="section-head">
+        <div>
+          <h2>Phần kiểm chứng: 6 Bài Test theo từng đặc tính Design Pattern</h2>
+          <div class="sub-hint">Bấm từng nút Test (hoặc dùng <code>Test tiếp theo ➡</code>) — cả 2 Web ở trên và sơ đồ UML sẽ đồng loạt cập nhật</div>
+        </div>
+        <div class="tour-nav">
+          <button id="prevBtn" class="btn btn-soft" type="button">⬅ Test trước</button>
+          <button id="rerunBtn" class="btn btn-primary" type="button">▶ Chạy lại Test này</button>
+          <button id="nextBtn" class="btn btn-teal" type="button">Test tiếp theo ➡</button>
+          <button id="scrollHeroBtn" class="btn btn-soft" type="button">⬆ Xem Trang chủ gốc</button>
+        </div>
+      </div>
+
+      <div class="test-grid">
+        <button class="test-btn active" data-test="strategy">
+          <span class="t-tag">Test 1 · Strategy (IoC)</span>
+          <strong>Thêm gói Ship mới ($1.50) bằng Config</strong>
+          <small>Chứng minh: Sửa 0 dòng code lõi vẫn chạy gói mới.</small>
+        </button>
+
+        <button class="test-btn" data-test="proxy">
+          <span class="t-tag">Test 2 · Proxy + Chain</span>
+          <strong>Cắm Plugin 1STBUY (-20%) + HANDLED_STOP</strong>
+          <small>Chứng minh: <code>$Proxy</code> tự gọi plugin ngoài theo ưu tiên.</small>
+        </button>
+
+        <button class="test-btn" data-test="rollback">
+          <span class="t-tag">Test 3 · Chain + Command Rollback</span>
+          <strong>Lỗi Trừ kho sau khi đã trừ tiền &amp; chốt thuế</strong>
+          <small>Chứng minh: Ngăn xếp LIFO hoàn tác trả đủ $100 ví.</small>
+        </button>
+
+        <button class="test-btn" data-test="template">
+          <span class="t-tag">Test 4 · Template Method + Observer</span>
+          <strong>Đặt đơn vi-VN khi Mail Server chậm 350ms</strong>
+          <small>Chứng minh: <code>finally</code> chống rò rỉ + lộ lỗi thiếu <code>TaskExecutor</code>.</small>
+        </button>
+
+        <button class="test-btn" data-test="visitor">
+          <span class="t-tag">Test 5 · Visitor (Broadleaf Admin)</span>
+          <strong>Mở rộng kiểu Metadata mới (AdornedTarget)</strong>
+          <small>Chứng minh: Double Dispatch thay thế chuỗi <code>instanceof</code>.</small>
+        </button>
+
+        <button class="test-btn" data-test="builder_proto">
+          <span class="t-tag">Test 6 · Builder + Prototype (Admin)</span>
+          <strong>Tạo Rule + Chạy 2 Bộ lọc song song (&gt;$15 &amp; Habanero)</strong>
+          <small>Chứng minh: Tránh đảo tham số &amp; <code>clone()</code> chống nhiễu.</small>
+        </button>
+      </div>
+
+      <div class="story-box">
+        <div class="story-badge" id="storyBadge">TEST 1 / 6 · STRATEGY</div>
+        <div id="storyScenario" class="story-main">—</div>
+        <div id="storySpeak" class="story-speak">—</div>
+      </div>
+
+      <div class="verdict-grid">
+        <div class="verdict-col v-left">
+          <div class="v-head">
+            <span class="v-title">KẾT QUẢ WEB A — KHÔNG PATTERN</span>
+            <span id="vBadgeA" class="v-pill v-wait">Đang chạy...</span>
+          </div>
+          <div id="vHeadlineA" class="v-headline">—</div>
+          <div id="vFlowA" class="xray-flow"></div>
+          <div id="vDetailA" class="v-detail"></div>
+        </div>
+
+        <div class="verdict-col v-right">
+          <div class="v-head">
+            <span class="v-title">KẾT QUẢ WEB B — CÓ PATTERN (BROADLEAF)</span>
+            <span id="vBadgeB" class="v-pill v-wait">Đang chạy...</span>
+          </div>
+          <div id="vHeadlineB" class="v-headline">—</div>
+          <div id="vFlowB" class="xray-flow"></div>
+          <div id="vDetailB" class="v-detail"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SỐ LIỆU ĐO THẬT & CODE WALKTHROUGH -->
+    <section class="card">
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="metricsTab">Bảng số liệu đo trực tiếp trên đĩa (Được vs Mất)</button>
+        <button class="tab-btn" data-tab="codeTab">Mở xem mã nguồn thật bên trong 2 Web (Chứng minh 0 dòng lõi sửa)</button>
+      </div>
+
+      <div id="metricsTab" class="tab-panel active">
+        <table class="metrics-table">
+          <thead>
+            <tr>
+              <th>Tiêu chí đo / Kiểm chứng</th>
+              <th>Web A — Không Pattern (<code>without-pattern</code>)</th>
+              <th>Web B — Có Pattern (<code>with-pattern</code>)</th>
+              <th>Ý nghĩa trình bày</th>
+            </tr>
+          </thead>
+          <tbody id="metricsBody"></tbody>
+        </table>
+      </div>
+
+      <div id="codeTab" class="tab-panel">
+        <div class="code-compare">
+          <div>
+            <div class="code-label label-orange">Web A — Tất cả dồn trong 1 tệp if/else</div>
+            <select id="leftFileSelect" class="file-select"></select>
+            <pre id="leftCodeView" class="code-box"></pre>
+          </div>
+          <div>
+            <div class="code-label label-teal">Web B — Tách Config JSON, File Plugin rời &amp; Lõi Pattern</div>
+            <select id="rightFileSelect" class="file-select"></select>
+            <pre id="rightCodeView" class="code-box"></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>

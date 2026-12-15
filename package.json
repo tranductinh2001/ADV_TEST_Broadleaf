@@ -1,0 +1,11 @@
+{
+  "name": "broadleaf-pattern-comparative-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Demo đối chiếu kiến trúc Không Design Pattern (Code-First) và Có Design Pattern (mô phỏng Broadleaf Commerce CE commit 0ffc1de)",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/demo.test.js"
+  }
+}
